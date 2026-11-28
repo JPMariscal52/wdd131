@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+header {
+    background-color: #3b5998;
+    color: #ffffff;
+    padding: 1rem 1.5rem;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+#menu {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#menu::before {
+    content: "≡";
+}
+
+#menu.open::before {
+    content: "✕";
+    font-size: 1.6rem;
+}
+
+.navigation {
+    display: none;
+    flex-direction: column;
+    margin-top: 1rem;
+    gap: 0.25rem;
+}
+
+.navigation.open {
+    display: flex;
+}
+
+.navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a:focus {
+    background-color: #8b9dc3;
+    color: #1d2d50;
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    color: #2c3e50;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+footer {
+    background-color: #3b5998;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+footer p:last-child {
+    color: #dfe3ee;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+.temple-card {
+    background-color: #eeeeee;
+    border: 1px solid #dddddd;
+    padding: 1rem;
+    text-align: center;
+}
+
+.temple-card h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 0.35rem;
+}
+
+.temple-card p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    color: #2c3e50;
+}
+
+.temple-card p span {
+    color: #3835f1;
+    font-weight: 600;
+}
+
+.temple-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.6 / 1;
+    object-fit: cover;
+    margin-top: 0.9rem;
+    border-radius: 2px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
