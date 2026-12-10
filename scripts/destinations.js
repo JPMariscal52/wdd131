@@ -15,7 +15,7 @@ const destinations = [
         "Palace of Fine Arts",
         "Coyoacán and Frida Kahlo Museum"
     ],
-    imageUrl: "images/CDMX.WEBP"
+    imageUrl: "images/CDMX.webp"
     },
     {
         id: "chichen-itza",
