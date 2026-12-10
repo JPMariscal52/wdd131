@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plan your visit to Mexico with practical travel tips about seasons, transportation, and preparing for your trip.">
+  <meta name="author" content=" Jose Pablo Mariscal">
+  <title>Plan Your Trip | Wonderful Mexico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Wonderful Mexico home">
+    <img src="images/logomexico.webp" alt="Wonderful Mexico logo" width="76" height="76">
+    <span class="brand-name">Wonderful Mexico</span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a class="active" href="plan.html" aria-current="page">Plan Your Trip</a>
+  </nav>
+</header>
+<main>
+  <section class="page-hero planning-hero">
+    <div class="page-hero-content">
+      <p class="eyebrow">Travel with confidence</p>
+      <h1>A little planning makes a big difference.</h1>
+      <p>Use these ideas to prepare for your visit and make the most of your time in Mexico.</p>
+    </div>
+  </section>
+  <section class="content-width page-intro">
+    <p class="eyebrow">Before you go</p>
+    <h2>Helpful things to consider</h2>
+    <p>Mexico is a large and diverse country. Weather, travel times, and local experiences can vary considerably by region.</p>
+  </section>
+
+  <section class="season-section">
+    <div class="content-width season-layout">
+      <div>
+        <p class="eyebrow">Know before you travel</p>
+        <h2>Mexico has many climates</h2>
+        <p>There is no single best season for every destination. The dry season is generally from November to April in many regions, while the rainy season often falls between May and October. Coastal weather and hurricane season require additional research.</p>
+      </div>
+      <aside class="season-note">
+        <h3>Before booking</h3>
+        <ul>
+          <li>Check the local forecast and seasonal conditions.</li>
+          <li>Confirm opening hours and reservation requirements.</li>
+          <li>Review official travel and safety guidance.</li>
+          <li>Keep copies of important travel documents.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+  <section class="content-width contact-section">
+    <div class="contact-copy">
+      <p class="eyebrow">Start planning</p>
+      <h2>What kind of Mexico experience are you looking for?</h2>
+    </div>
+    <form class="travel-form" action="thankyou.html" method="get">
+      <div class="form-field"><label for="visitor-name">Your name</label><input type="text" id="visitor-name" name="visitor-name" autocomplete="name" required></div>
+      <div class="form-field"><label for="visitor-email">Email address</label><input type="email" id="visitor-email" name="visitor-email" autocomplete="email" required></div>
+      <div class="form-field"><label for="interest">What interests you most?</label><select id="interest" name="interest" required><option value="" selected disabled>Select an experience...</option><option value="beaches">Beaches and coastal towns</option><option value="culture">History and culture</option><option value="nature">Nature and outdoor activities</option><option value="food">Food and local traditions</option><option value="cities">Historic cities</option></select></div>
+      <div class="form-field"><label for="travel-message">Tell us a little about your trip</label><textarea id="travel-message" name="travel-message" rows="5" placeholder="Share the places you would like to visit or the experiences you are looking for..."></textarea></div>
+      <button class="button form-button" type="submit">Send my travel interests</button>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <a class="footer-brand" href="index.html">Wonderful Mexico</a>
+      <p>Discover the many stories and landscapes of Mexico.</p></div><p class="copyright">&copy; 2026 - 🇲🇽 Jose Pablo Mariscal Ramos 🇲🇽 - Wonderful Mexico</p>
+    </div>
+  </footer>
+</body>
+</html>
