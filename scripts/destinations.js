@@ -29,7 +29,7 @@ const destinations = [
             "Sacred Cenote",
             "Temple of the Warriors"
         ],
-        imageUrl: "images/Chichen-Itza.WEBP"
+        imageUrl: "images/Chichen-Itza.webp"
     },
     {
         id: "riviera-maya",
@@ -43,7 +43,7 @@ const destinations = [
             "Akumal Beach",
             "Sian Ka'an Biosphere Reserve"
         ],
-        imageUrl: "images/Riviera-Maya.WEBP"
+        imageUrl: "images/Riviera-Maya.webp"
     },
     {
         id: "copper-canyon",
@@ -57,7 +57,7 @@ const destinations = [
             "Lake Arareko",
             "El Chepe Railway"
         ],
-        imageUrl: "images/Barrancas-Cobre.WEBP"
+        imageUrl: "images/Barrancas-Cobre.webp"
     },
     {
         id: "guanajuato",
@@ -71,7 +71,7 @@ const destinations = [
             "Alhóndiga de Granaditas",
             "Mummy Museum"
         ],
-        imageUrl: "images/Guanajuato.WEBP"
+        imageUrl: "images/Guanajuato.webp"
     },
     {
         id: "huatulco",
@@ -85,7 +85,7 @@ const destinations = [
             "Bahía Cacaluta",
             "Huatulco National Park"
         ],
-        imageUrl: "images/Huatulco.WEBP"
+        imageUrl: "images/Huatulco.webp"
     },
     {
         id: "teotihuacan",
@@ -99,7 +99,7 @@ const destinations = [
             "Avenue of the Dead",
             "Temple of the Feathered Serpent"
         ],
-        imageUrl: "images/Teotihuacan.WEBP"
+        imageUrl: "images/Teotihuacan.webp"
     },
     {
         id: "cholula",
@@ -113,7 +113,7 @@ const destinations = [
             "Cholula Archaeological Site",
             "San Pedro Market"
         ],
-        imageUrl: "images/Cholula.WEBP"
+        imageUrl: "images/Cholula.webp"
     },
     {
         id: "veracruz",
@@ -127,7 +127,7 @@ const destinations = [
             "Historic City Center",
             "Boca del Río"
         ],
-        imageUrl: "images/Veracruz.WEBP"
+        imageUrl: "images/Veracruz.webp"
     },
     {
         id: "zacatecas",
@@ -141,7 +141,7 @@ const destinations = [
             "Zacatecas Cathedral",
             "Rafael Coronel Museum"
         ],
-        imageUrl: "images/Zacatecas.WEBP"
+        imageUrl: "images/Zacatecas.webp"
     },
     {
         id: "palenque",
@@ -155,7 +155,7 @@ const destinations = [
             "Cross Group",
             "Palenque Site Museum"
         ],
-        imageUrl: "images/Palenque.WEBP"
+        imageUrl: "images/Palenque.webp"
     }
 ];
 
